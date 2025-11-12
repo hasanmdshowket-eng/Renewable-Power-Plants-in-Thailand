@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renewable Power Plants in Thailand</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom styles for serif font -->
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-weight: 600; /* Serif fonts often look better slightly bolder */
+        }
+        .content-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .plant-card {
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%; /* Make cards in a grid equal height */
+        }
+        .plant-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+        .plant-card h3 {
+            background-color: #f3f4f6; /* Light gray header */
+            border-bottom: 1px solid #d1d5db;
+            padding: 1rem 1.5rem;
+            font-size: 1.25rem;
+        }
+        .plant-card ul {
+            padding: 1.5rem;
+            list-style-type: none;
+            flex-grow: 1; /* Allows content to fill card */
+        }
+        .plant-card li {
+            position: relative;
+            padding-left: 1.75rem;
+            margin-bottom: 0.75rem;
+        }
+        .plant-card li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #16a34a; /* Green bullet point for renewables */
+            font-size: 1.25rem;
+            line-height: 1.25rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 leading-relaxed">
+
+    <div class="container mx-auto p-6 md:p-10 max-w-6xl">
+
+        <h1 class="text-3xl md:text-4xl font-bold text-center mb-8 text-gray-900">Renewable Power Plants in Thailand</h1>
+        <p class="text-center text-lg mb-10 text-gray-600">An overview of hydro, solar, wind, biomass, and geothermal sources.</p>
+
+        <!-- Key Summary Points -->
+        <div class="content-card">
+            <h2 class="text-2xl font-semibold mb-4 text-gray-900">Key Renewable Energy Points</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                <li><strong>Biomass Dominance:</strong> Biomass is the largest renewable contributor, accounting for 60.7% of renewable electricity, primarily using agricultural residue.</li>
+                <li><strong>Hydropower Capacity:</strong> EGAT operates 25 hydropower plants, providing significant large-scale renewable capacity (over 3,484 MW).</li>
+                <li><strong>Floating Solar Innovation:</strong> Thailand is actively developing floating solar projects on existing dam reservoirs, such as at Sirindhorn and Ubol Ratana Dams.</li>
+                <li><strong>Wind Clusters:</strong> Major wind farms are concentrated in key provinces like Nakhon Ratchasima and Chaiyaphum.</li>
+                <li><strong>Geothermal Niche:</strong> Geothermal power is a very minor contributor, with one small EGAT-owned plant.</li>
+            </ul>
+        </div>
+
+        <!-- Map and Geographic Overview -->
+        <div class="content-card">
+            <h2 class="text-2xl font-semibold mb-6 text-gray-900">Geographic Overview</h2>
+            
+            <figure class="mb-6">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Thailand_provinces_en.svg/1024px-Thailand_provinces_en.svg.png" 
+                     alt="Map of Thailand's provinces"
+                     class="w-full h-auto object-contain border rounded-md bg-white p-2"
+                     onerror="this.alt='Failed to load map of Thailand. This image shows the provinces.'; this.style.display='none';">
+                <figcaption class="text-center text-sm text-gray-600 mt-3">
+                    Map of Thailand's provinces. Renewable projects are widespread, with major plants in:
+                    <br>
+                    <strong>Tak, Kanchanaburi, Uttaradit</strong> (Hydropower); <strong>Nakhon Ratchasima</strong> (Hydro, Wind);
+                    <br>
+                    <strong>Ubon Ratchathani, Khon Kaen</strong> (Hydro, Solar); <strong>Chiang Mai</strong> (Hydro, Solar, Geothermal); <strong>Lopburi</strong> (Solar).
+                </figcaption>
+            </figure>
+        </div>
+
+        <!-- Detailed Plant List by Type -->
+        <div>
+            <h2 class="text-3xl font-bold text-center mb-10 text-gray-900">Renewable Plant Details by Type</h2>
+
+            <!-- 1. Hydropower -->
+            <section class="mb-12">
+                <h3 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-300">1. Hydropower Plants (EGAT)</h3>
+                <p class="text-lg text-gray-700 mb-6">EGAT operates 25 hydropower plants. The locations of major dams are grouped below by region.</p>
+                
+                <!-- Northern Region -->
+                <h4 class="text-xl font-semibold mb-4 text-gray-800">Northern Region</h4>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+                    <div class="plant-card">
+                        <h3>Bhumibol Dam (Tak)</h3>
+                        <ul><li><strong>Capacity:</strong> 779.20 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Sirikit Dam (Uttaradit)</h3>
+                        <ul><li><strong>Capacity:</strong> 500.00 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Mae Ngat Somboon Chon (Chiang Mai)</h3>
+                        <ul><li><strong>Capacity:</strong> 9.00 MW</li></ul>
+                    </div>
+                </div>
+
+                <!-- Northeastern Region -->
+                <h4 class="text-xl font-semibold mb-4 text-gray-800">Northeastern Region</h4>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+                    <div class="plant-card">
+                        <h3>Lam Ta Khong (Nakhon Ratchasima)</h3>
+                        <ul><li><strong>Capacity:</strong> 500.00 MW</li><li><strong>Notes:</strong> Pumped Storage</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Pak Mun Dam (Ubon Ratchathani)</h3>
+                        <ul><li><strong>Capacity:</strong> 136.00 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Chulabhorn Dam (Chaiyaphum)</h3>
+                        <ul><li><strong>Capacity:</strong> 40.00 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Sirindhorn Dam (Ubon Ratchathani)</h3>
+                        <ul><li><strong>Capacity:</strong> 36.00 MW</li><li><strong>Notes:</strong> Hosts floating solar</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Ubol Ratana Dam (Khon Kaen)</h3>
+                        <ul><li><strong>Capacity:</strong> 25.20 MW</li><li><strong>Notes:</strong> Hosts floating solar</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Nam Pung Dam (Sakon Nakhon)</h3>
+                        <ul><li><strong>Capacity:</strong> 6.00 MW</li></ul>
+                    </div>
+                </div>
+                
+                <!-- Western Region -->
+                <h4 class="text-xl font-semibold mb-4 text-gray-800">Western Region</h4>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+                    <div class="plant-card">
+                        <h3>Srinagarind Dam (Kanchanaburi)</h3>
+                        <ul><li><strong>Capacity:</strong> 720.00 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Vajiralongkorn Dam (Kanchanaburi)</h3>
+                        <ul><li><strong>Capacity:</strong> 300.00 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Tha Thung Na Dam (Kanchanaburi)</h3>
+                        <ul><li><strong>Capacity:</strong> 39.00 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Kaeng Krachan Dam (Phetchaburi)</h3>
+                        <ul><li><strong>Capacity:</strong> 19.00 MW</li></ul>
+                    </div>
+                </div>
+
+                <!-- Southern & Eastern Regions -->
+                <h4 class="text-xl font-semibold mb-4 text-gray-800">Southern & Eastern Regions</h4>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+                    <div class="plant-card">
+                        <h3>Rajaprabha Dam (Surat Thani)</h3>
+                        <ul><li><strong>Capacity:</strong> 240.00 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Bang Lang Dam (Yala)</h3>
+                        <ul><li><strong>Capacity:</strong> 72.00 MW</li></ul>
+                    </div>
+                     <div class="plant-card">
+                        <h3>Khlong Chong Klum (Sa Kaeo)</h3>
+                        <ul><li><strong>Capacity:</strong> 0.02 MW</li></ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Solar Power -->
+            <section class="mb-12">
+                <h3 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-300">2. Solar Power Plants</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="plant-card">
+                        <h3>Sirindhorn Dam (Ubon Ratchathani)</h3>
+                        <ul><li><strong>Type:</strong> Floating Solar (EGAT)</li><li><strong>Capacity:</strong> 45 MW (Operational 2021)</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Lopburi Solar Farm (Lopburi)</h3>
+                        <ul><li><strong>Type:</strong> Ground-mount</li><li><strong>Capacity:</strong> 84 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Ubol Ratana Dam (Khon Kaen)</h3>
+                        <ul><li><strong>Type:</strong> Floating Solar (EGAT)</li><li><strong>Notes:</strong> Operating project</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Ta Sang (Nakhon Sawan)</h3>
+                        <ul><li><strong>Operator:</strong> G-Power Source</li><li><strong>Capacity:</strong> 7.6 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>EGAT Small Plants (Various)</h3>
+                        <ul>
+                            <li><strong>Pha Bong (Mae Hong Son):</strong> 0.50 MW</li>
+                            <li><strong>Thap Sakae (Prachuap Khiri Khan)</strong></li>
+                            <li><strong>San Kamphaeng (Chiang Mai):</strong> 0.02 MW</li>
+                            <li><strong>Khlong Chong Klum (Sa Kaeo):</strong> 0.02 MW</li>
+                            <li><strong>Phrom Thep Cape (Phuket):</strong> 0.01 MW</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Wind Power -->
+            <section class="mb-12">
+                <h3 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-300">3. Wind Power Plants</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="plant-card">
+                        <h3>Korat Wind Farm (Nakhon Ratchasima)</h3>
+                        <ul><li><strong>Capacity:</strong> 207 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Huay Bong 2 & 3 (Nakhon Ratchasima)</h3>
+                        <ul><li><strong>Capacity:</strong> 103.5 MW (each)</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Chaiyaphum Wind Farm (Chaiyaphum)</h3>
+                        <ul><li><strong>Capacity:</strong> 80 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Phetchabun Wind Farm (Phetchabun)</h3>
+                        <ul><li><strong>Capacity:</strong> 60 MW</li></ul>
+                    </div>
+                    <div class="plant-card">
+                        <h3>Lamtakong (Nakhon Ratchasima)</h3>
+                        <ul><li><strong>Operator:</strong> EGAT</li><li><strong>Capacity:</strong> 2.50 MW</li></ul>
+                    </div>
+                     <div class="plant-card">
+                        <h3>Phrom Thep Cape (Phuket)</h3>
+                        <ul><li><strong>Operator:</strong> EGAT (Testing)</li><li><strong>Capacity:</strong> 0.19 MW</li></ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Biomass & Biogas -->
+            <section class="mb-12">
+                <h3 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-300">4. Biomass & Biogas Plants</h3>
+                <div class="content-card">
+                    <ul class="list-disc list-inside space-y-3 text-gray-700">
+                        <li><strong>Note:</strong> This is the largest renewable source (60.7%), using organic matter like crop residue (husk, bagasse).</li>
+                        <li>It is highly distributed among various SPPs and VSPPs.</li>
+                        <li><strong>Example:</strong> Saraff Energies Co., Ltd (Krabi) - 12 MW</li>
+                        <li><strong>Example:</strong> Siriwattana Green Power Co., Ltd (N/A) - 9.9 MW</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 5. Geothermal -->
+            <section class="mb-12">
+                <h3 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-300">5. Geothermal Power Plants</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3">
+                    <div class="plant-card">
+                        <h3>Fang Geothermal Plant (Chiang Mai)</h3>
+                        <ul>
+                            <li><strong>Operator:</strong> EGAT</li>
+                            <li><strong>Capacity:</strong> 0.3 MW</li>
+                            <li><strong>Notes:</strong> Uses heat from the earth's interior.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</body>
+</html>
